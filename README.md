@@ -1,95 +1,26 @@
-# Teneo Beacon
 
-**Teneo Beacon turns the devices you already own into part of a global network that gives AI agents real-time access to the open web.** Run it in the background, share bandwidth you aren't using, and earn rewards for every hour your Beacon is online.
 
-AI agents increasingly need to see the web the way people do: live pages, local results, from real connections in real countries. Beacon operators provide exactly that. Since launching in April 2026, the network has grown to **20,000+ verified operators in 150+ countries**, with **8,300+ Beacons online** across **120+ countries**.
+Dear Teneo Team,
 
-[Download](#download) · [Expedition Hub](https://hub.teneo.pro) · [Website](https://teneo.pro) · [Discord](https://discord.gg/WJQpSUsbu3)
+I write respectfully to appeal for a review of the restriction on my account.
 
----
+I am a genuine community member and long-time participant. My residential Beacon node, “Zainul”, has run on my own connection in Nigeria, and I have supported the network in good faith. In Epoch 1 I earned over 3 million Teneo Points and more than 71,000 Fragments, and I continued into Epoch 2.
 
-## Download
+On 12 December 2026, I attempted to run an additional Beacon node using the CLI on a cloud machine, hoping to contribute more uptime to the network. I now understand this was against the spirit of the rules, as only genuine residential participation should earn. That node was banned, and I accept that decision for that node.
 
-**Current version: 0.4.9**
+As soon as I understood the problem, I stopped and uninstalled the CLI node the same day, deleted all its files, and have not attempted to run it again. I did not intend to cheat, farm unfairly, or harm the network. It was a mistake made from enthusiasm, not bad faith.
 
-| Platform | Get it | |
-|----------|--------|---|
-| **Android** | [Google Play](https://play.google.com/store/apps/details?id=teneo.node) | |
-| **iOS** | [TestFlight](https://testflight.apple.com/join/bSUKTYJn) | Public TestFlight; App Store release to follow |
-| **macOS** (Apple Silicon + Intel) | `.dmg` from the [latest release](https://github.com/TeneoProtocolAI/teneo-node-app-release-beta/releases/latest) | Developer ID signed and notarized by Apple |
-| **Windows 10/11** | `.exe` installer (recommended) or `.msi` from the [latest release](https://github.com/TeneoProtocolAI/teneo-node-app-release-beta/releases/latest) | |
-| **Linux** (Debian/Ubuntu, Fedora/RHEL) | `.deb` / `.rpm` from the [latest release](https://github.com/TeneoProtocolAI/teneo-node-app-release-beta/releases/latest) | |
-| **Raspberry Pi, servers, NAS** | [Teneo Beacon CLI](https://github.com/TeneoProtocolAI/teneo-beacon-cli) | Headless, one-line install |
+Since then, my account has shown “Sync temporarily unavailable”, my multiplier and streak have decayed, and my legitimate residential node has been affected. I am appealing for mercy and a second chance for my main account and my residential “Zainul” node only.
 
-Desktop apps update themselves: when a new version is published you'll see an in-app update prompt. Every update is cryptographically signed and verified before it installs.
+I pledge to run only my residential Beacon, follow all Teneo rules, and never use a CLI, datacentre, VPN or multi-node setup again.
 
-## How it works
+Please review my account and consider lifting the restriction. I value being part of Teneo and want to continue contributing honestly.
 
-1. **Install** Beacon on your phone, laptop or desktop.
-2. **Sign up** with your Teneo account and review the consent screen.
-3. **Connect.** Beacon runs quietly in the background and starts earning right away.
-4. **Boost** every 8 hours in the app to grow your multiplier.
+Thank you for your time and understanding.
 
-You can disconnect at any time.
-
-## What you earn
-
-| | |
-|---|---|
-| **Fragments** | Earned continuously while your Beacon is online. |
-| **Beacon Power** | Claim your Fragments every 8 hours to grow a multiplier of up to 3x. Consistency is rewarded; missed windows decay it gradually, and earned Fragments are never lost. |
-| **Teneo Points** | Earned alongside Fragments while your node is connected. |
-| **USDC rewards** | Fragments can also count toward community rewards such as USDC prize draws. **7,500+ USDC** has been awarded to **2,300+ winners** so far. |
-| **Referrals** | Earn a share of the Fragments your referrals generate, plus milestone bonuses and a growing referral multiplier. |
-| **Your fleet** | Run Beacon on every device you own. Each device on its own internet connection earns on its own. |
-
-Track everything — Fragments, quests, referrals and your device fleet — in the **[Expedition Hub](https://hub.teneo.pro)**.
-
-## Safety and privacy
-
-- **Opt-in, always.** Beacon asks for your explicit consent before it shares anything, and you can stop at any time.
-- **Your private network stays private.** Beacon refuses connections to your local network, your router and other private or loopback addresses.
-- **Built-in safeguards.** Risky connection types are refused on the device itself.
-- **No access to your data.** Beacon relays network connections only. It does not read your files, browsing history, contacts or other apps.
-- **Fair use.** Bandwidth contributed per device is limited, so Beacon stays light on your data plan and battery.
-- **Home and mobile connections only.** Beacon is built for real residential and mobile internet connections. VPNs and proxies are not supported.
-- **Signed builds.** macOS builds are signed and notarized by Apple, Android builds are signed for Google Play, and desktop updates are signature-verified before they install.
-
-Full details: [Terms of Service](https://legal.teneo.pro/terms) · [Privacy Policy](https://legal.teneo.pro/privacy)
-
-## Install notes
-
-### Android
-Install from [Google Play](https://play.google.com/store/apps/details?id=teneo.node) and sign in. For best uptime, allow Beacon to run in the background when the app asks. Some manufacturers' battery savers stop background apps, and the app shows device-specific tips when that happens.
-
-### iOS
-Join via [TestFlight](https://testflight.apple.com/join/bSUKTYJn), install the app, then sign in with your Teneo account.
-
-### macOS
-Open the `.dmg` and drag **Teneo Beacon** to Applications.
-
-### Windows
-Run the `.exe` installer (or the `.msi`). If Windows SmartScreen shows "Windows protected your PC", choose **More info → Run anyway**.
-
-### Linux
-```bash
-# Debian / Ubuntu
-sudo apt install ./Teneo.Beacon_*_amd64.deb
-
-# Fedora / RHEL
-sudo dnf install ./Teneo.Beacon-*.x86_64.rpm
-```
-
-## Links
-
-| | |
-|---|---|
-| Expedition Hub | [hub.teneo.pro](https://hub.teneo.pro) |
-| Website | [teneo.pro](https://teneo.pro) |
-| Beacon CLI (Raspberry Pi / Linux / macOS servers) | [teneo-beacon-cli](https://github.com/TeneoProtocolAI/teneo-beacon-cli) |
-| Discord | [discord.gg/WJQpSUsbu3](https://discord.gg/WJQpSUsbu3) |
-| X | [@teneo_protocol](https://x.com/teneo_protocol) |
-| Terms of Service | [legal.teneo.pro/terms](https://legal.teneo.pro/terms) |
-| Privacy Policy | [legal.teneo.pro/privacy](https://legal.teneo.pro/privacy) |
-
-This repository hosts the official signed Teneo Beacon builds.
+Yours faithfully,  
+Zainu Sani Ahmad  
+Account: zainusaniahmad2@yahoo.com  
+X: @arbeedeenz_  
+Discord: @arbeedeenz
+Yahoo Mail: Search, organise, conquer
